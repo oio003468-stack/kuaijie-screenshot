@@ -1,0 +1,7 @@
+# 本机设置（含个人保存路径），不入库
+config.ini
+
+# 截图产物 / 系统文件
+*.png
+Thumbs.db
+.DS_Store
